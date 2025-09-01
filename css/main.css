@@ -1,0 +1,224 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+}
+
+h1,
+h2 {
+    text-transform: capitalize;
+    text-align: center;
+}
+
+.mainContainer {
+    width: 1000px;
+    border: 1px black solid;
+    margin: auto;
+    height: 540px;
+    margin-top: 50px;
+}
+
+.header {
+    background-color: #f4f4f4;
+    padding-top: 30px;
+    ;
+    border-bottom: 1px solid #ccc;
+    text-align: center;
+    height: 100px;
+}
+
+.header h1 {
+    margin: 0;
+    font-size: 24px;
+}
+
+.menu {
+    width: 100%;
+    height: 40px;
+    border: 1px solid black;
+}
+
+.menu ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.menu ul li {
+    flex-basis: 200px;
+    padding: 10px;
+    /* height: 40px; */
+    border: 1px solid black;
+    background-color: bisque;
+    text-align: center;
+}
+
+.menu ul li:hover {
+    background-color: rgb(236, 139, 236);
+    transition: ease 1.3s;
+}
+
+.menu a {
+    color: black;
+    font-weight: bold;
+}
+
+.sideBarMenuAndImage {
+    display: flex;
+}
+
+.sideBarMenu {
+    flex-basis: 250px;
+    text-align: center;
+}
+
+.sideBarMenu ul li {
+    height: 40px;
+    border: 1px solid black;
+    padding: 10px;
+    background-color: darkgray;
+}
+
+.sideBarMenu ul li:hover {
+    background-color: rgb(49, 241, 123);
+    transition: ease 1.3s;
+}
+
+.sideBarMenu a {
+    color: black;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.sideBarImage {
+    flex-basis: 750px;
+    height: 200px;
+}
+
+.sideBarImage img {
+    width: 100%;
+    height: 200px;
+}
+
+.menu ul li a:hover,.sideBarMenu ul li a:hover,.footer ul li a:hover{
+    transition: ease 1.3s;
+    text-transform: uppercase;
+    color: white;
+}
+
+.ourClients {
+    padding: 10px;
+    background-color: azure;
+    border: 1px solid black;
+    height: 50px;
+}
+
+.clientImages {
+    display: flex;
+    height: 100px;
+}
+
+.image {
+    flex-basis: 33.33%;
+    border: 1px solid rgb(8, 8, 8);
+}
+
+.image img {
+    width: 100%;
+    height: 100%;
+}
+
+.footer {
+    background-color: #96ec24;
+    border: 1px solid #0a0a0a;
+    height: 50px;
+}
+
+.footer ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 16px;
+}
+
+.footer a {
+    font-weight: bold;
+    color: black;
+    font-size: 20px;
+    padding: 0 10px;
+}
+
+/* about section */
+.aboutSection {
+    padding: 20px;
+    flex-basis: 750px;
+    height: 200px;
+    border-left: 1px solid #070707;
+    border-bottom: 0px solid #070707;
+    border-top: 1px solid #070707;
+    text-align: justify;
+    margin: 0 auto;
+}
+
+.aboutSection h2 {
+    margin-bottom: 10px;
+}
+
+.aboutSection p {
+    line-height: 1.6;
+    font-family:cursive;
+}
+.blockDiv {
+    height: 150px;
+    border-right: 1px solid #0a0a0a;
+    width: 250px;
+}
+/* course section */
+.courseSection{
+    text-align: justify;
+}
+.courseSection ol{
+    padding-left: 220px;
+}
+.courseSection ol li{
+    list-style: decimal;
+    font-weight: bold;
+    padding-top: 20px;
+    text-transform: capitalize;
+}
+/* gallery section */
+.galleryBox{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1%;
+}
+.imageWidth{
+    flex-basis: 32.33%;
+    height: 130px;
+    padding-top: 10px;
+}
+.imageWidth img{
+    width: 100%;
+    height: 100%;
+}
+/* contact section */
+.contactSection ul{
+    padding-left: 185px;
+    padding-top: 5px;
+}
+.contactSection ul li p a:hover{
+    background-color: black !important;
+    color: white !important;
+    transition: ease 1.3s;
+    padding: 3px;
+}
+.contactSection ul li{
+    padding-top: 20px;
+    text-transform: capitalize;
+}
+.contactSection span{
+font-weight: bold;
+text-transform: capitalize;
+}
